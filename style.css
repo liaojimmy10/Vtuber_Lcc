@@ -450,7 +450,7 @@ dialog.player::backdrop{background:rgba(76,76,109,.85);}
 /* 浮在播放框右側的小圖 */
 .player-side{
   position:absolute;
-  left:calc(100% + 28px);   /* 貼在播放框右邊 28px 處 */
+  right:calc(100% + 28px);   /* 貼在播放框右邊 28px 處 */
   top:50%;
   transform:translateY(-50%);
   width:400px;
